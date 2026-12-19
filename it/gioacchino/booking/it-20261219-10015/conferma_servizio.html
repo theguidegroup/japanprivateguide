@@ -5,6 +5,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tour Privato del Giappone 2027</title>
+  <link rel="shortcut icon" href="../../../../favicon.ico">
+  <link rel="stylesheet" href="../../../../style.css">
+  <link rel="stylesheet" href="../../../../index.css">
+  <script async data-id="101494630" src="//static.getclicky.com/js"></script>
 <style>
   * { box-sizing: border-box; }
 
@@ -101,7 +105,7 @@
   }
 
   .price-box {
-    background: #f7f1f3;
+    background: #fff9fb;
     padding: 20px;
     border-radius: 7px;
     margin-top: 15px;
@@ -151,6 +155,38 @@
     .day { gap: 10px; }
     .date { min-width: 58px; }
   }
+
+.hero-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 25px 0;
+}
+
+.hero-gallery img {
+  width: 100%;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 7px;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.hero-gallery img:hover {
+  transform: scale(1.04);
+}
+
+@media (max-width: 500px) {
+  .hero-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .hero-gallery img {
+    height: 115px;
+  }
+}
+
 </style>
 </head>
 
@@ -158,12 +194,24 @@
 <div class="container">
 
   <div class="top">
+    <img src="../../avatar.jpg" class="guide-avatar" style="margin-bottom: 8px;">
     <h1>GIAPPONE – TOUR PRIVATO</h1>
     <div class="subtitle">
       25 Ottobre – 6 Novembre 2027<br>
       13 giorni / 10 giornate di visite guidate
     </div>
   </div>
+
+<div class="hero-gallery">
+  <img src="../../../../img/gallery/1.jpg" alt="Mount Fuji">
+  <img src="../../../../img/gallery/2.jpg" alt="Tokyo">
+  <img src="../../../../img/gallery/3.jpg" alt="Kyoto">
+  <img src="../../../../img/gallery/4.jpg" alt="Nara">
+  <img src="../../../../img/gallery/5.jpg" alt="Kanazawa">
+  <img src="../../../../img/gallery/6.jpg" alt="Shirakawa-go">
+  <img src="../../../../img/gallery/7.jpg" alt="Miyajima">
+  <img src="../../../../img/gallery/8.jpg" alt="Himeji Castle">
+</div>
 
   <div class="intro">
     Un viaggio alla scoperta del Giappone, tra città moderne,
